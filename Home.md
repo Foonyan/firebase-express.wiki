@@ -2,7 +2,7 @@ Welcome to the firebase-express wiki!
 
 firadatabaseを使うには
 
-git pull <>
+git clone <>
 
 ディレクトリに移動しnpm install
 
